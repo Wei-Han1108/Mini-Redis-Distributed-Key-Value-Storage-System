@@ -1,7 +1,7 @@
 # Final Project Proposal: Mini Redis — Distributed Key-Value Storage System
 
 **Team Members:**  
-Myself
+Vicky
 ## 1. Subject and Goal
 I propose to build **Mini Redis**, a simplified distributed key-value store inspired by Redis and Dynamo.  
 My goal is to demonstrate practical understanding of **replication, consistency, and fault tolerance** in distributed systems.
