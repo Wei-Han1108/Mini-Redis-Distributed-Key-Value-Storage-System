@@ -1,14 +1,10 @@
 # Final Project Proposal: Mini Redis — Distributed Key-Value Storage System
 
 **Team Members:**  
-- [Your Name]  
-- [Partner’s Name]  
-
----
-
+Myself
 ## 1. Subject and Goal
-We propose to build **Mini Redis**, a simplified distributed key-value store inspired by Redis and Dynamo.  
-Our goal is to demonstrate practical understanding of **replication, consistency, and fault tolerance** in distributed systems.
+I propose to build **Mini Redis**, a simplified distributed key-value store inspired by Redis and Dynamo.  
+My goal is to demonstrate practical understanding of **replication, consistency, and fault tolerance** in distributed systems.
 
 ### Core Features
 - **Consistent Hashing** for data partitioning and load balancing.  
@@ -23,8 +19,8 @@ Our goal is to demonstrate practical understanding of **replication, consistency
 ## 2. Team Roles
 | Member | Responsibilities |
 |:--------|:-----------------|
-| [Your Name] | System design, networking, consistent hashing, CLI tools. |
-| [Partner’s Name] | Replication, consistency, leader election, performance testing. |
+| System design, networking, consistent hashing, CLI tools. |
+| Replication, consistency, leader election, performance testing. |
 
 Both members will collaborate on documentation, integration, and final presentation.
 
